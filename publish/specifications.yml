@@ -36,3 +36,10 @@ building_blocks:
     repository: GovStackWorkingGroup/bb-file-management
     ref: v0.6
     description: Test draft, not yet migrated to a core and extensions.
+    
+  - id: purpose
+    title: Purpose Document
+    repository: GovStackWorkingGroup/govstack-purpose
+    ref: proposal-0.1
+    description: Why GovStack exists, whom it serves and what it offers.
+    profile: purpose
